@@ -180,8 +180,6 @@ NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간�
 
 듣기 메모로 고른 아홉 특징을 표준화하고, 1–50위 거리의 중앙값을 경계로 하위권 후보를 센다. 이 경계 안에 하위권 15곡이 들어왔다.
 
-주재찬과 함께 작성한 기말 튜토리얼이다.
-
 🌐 [Live](https://kim-kwanho.github.io/indie-top100/) · 📂 [Repo](https://github.com/kim-kwanho/indie-top100)
 
 </td>
