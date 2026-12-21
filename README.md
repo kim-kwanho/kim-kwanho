@@ -26,6 +26,7 @@
 > - **AI / RAG** — FastAPI · pgvector 검색 게이트 · 근거 없으면 답하지 않는 파이프라인
 > - **Web** — Next.js · TypeScript 실서비스 · Vite 데모 · Cloudflare Workers 배포
 > - **Algorithms** — Dijkstra · k-d 트리 · C++ OOP 협업 필터링
+> - **Data** — pandas · 멜론 인디 Top100 음향 특징 비교
 > - **Robotics** — ROS 2 · Nav2 · YOLO AMR, 로컬 LLM 상위 주행 판단
 
 <br/>
