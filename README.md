@@ -177,9 +177,9 @@ NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간�
 <img src="https://img.shields.io/badge/matplotlib-11557C?style=flat-square"/>
 <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white"/>
 
-멜론 2026년 9월 인디 월간 Top100에서, **51–100위 곡이 1–50위 평균과 가까운지** 본다.
+From Melon September 2026 Indie Monthly Top 100, this checks **whether ranks 51–100 sit close to the ranks 1–50 average**.
 
-듣기 메모로 고른 아홉 특징을 표준화하고, 1–50위 거리의 중앙값을 경계로 하위권 후보를 센다. 이 경계 안에 하위권 15곡이 들어왔다.
+Nine features chosen from listening notes are standardized, then lower-ranked tracks are counted against the median distance of the top 50. 15 lower-ranked tracks fell inside that boundary.
 
 🌐 [Live](https://kim-kwanho.github.io/indie-top100/) · 📂 [Repo](https://github.com/kim-kwanho/indie-top100)
 
