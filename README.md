@@ -168,7 +168,7 @@ NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간�
   <tr>
     <td colspan="2" valign="top">
 
-### 🎵 [indie-top100](https://github.com/kim-kwanho/indie-top100) — 숭실대 AI데이터분석및실습 기말 튜토리얼
+### 🎵 [indie-top100](https://github.com/kim-kwanho/indie-top100) — Data Analysis Tutorial
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
