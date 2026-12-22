@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=640&lines=%EC%88%AD%EC%8B%A4%EB%8C%80%ED%95%99%EA%B5%90+%C2%B7+%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98+%C2%B7+Next.js;TypeScript+%EC%9B%B9+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B0%9C%EB%B0%9C;RAG+%C2%B7+pgvector+%C2%B7+FastAPI;Dijkstra+%C2%B7+k-d+%ED%8A%B8%EB%A6%AC+%C2%B7+%EC%B5%9C%EB%8B%A8+%EA%B2%BD%EB%A1%9C;ROS+2+%C2%B7+Nav2+%C2%B7+AMR+%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89;C%2B%2B+OOP+%C2%B7+%ED%98%91%EC%97%85+%ED%95%84%ED%84%B0%EB%A7%81+%EC%B6%94%EC%B2%9C" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=640&lines=%EC%88%AD%EC%8B%A4%EB%8C%80%ED%95%99%EA%B5%90+%C2%B7+%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98+%C2%B7+Next.js;TypeScript+%EC%9B%B9+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B0%9C%EB%B0%9C;RAG+%C2%B7+pgvector+%C2%B7+FastAPI;Dijkstra+%C2%B7+k-d+%ED%8A%B8%EB%A6%AC+%C2%B7+%EC%B5%9C%EB%8B%A8+%EA%B2%BD%EB%A1%9C;pandas+%C2%B7+Data+Analysis;ROS+2+%C2%B7+Nav2+%C2%B7+AMR+%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89" alt="Typing intro"/>
 
 <br/>
 
@@ -26,7 +26,7 @@
 > - **AI / RAG** — FastAPI · pgvector 검색 게이트 · 근거 없으면 답하지 않는 파이프라인
 > - **Web** — Next.js · TypeScript 실서비스 · Vite 데모 · Cloudflare Workers 배포
 > - **Algorithms** — Dijkstra · k-d 트리 · C++ OOP 협업 필터링
-> - **Data** — pandas · 멜론 인디 Top100 음향 특징 비교
+> - **Data** — pandas · Melon indie Top 100 audio-feature comparison
 > - **Robotics** — ROS 2 · Nav2 · YOLO AMR, 로컬 LLM 상위 주행 판단
 
 <br/>
