@@ -152,7 +152,7 @@
 
 한 번에 갈 수 있는 거리가 막혀 있을 때, **지구에서 목적지 별까지 총 이동 시간이 가장 짧은 경로**를 찾는다.
 
-NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간을 확정하면 **k-d 트리**가 반경 X 안의 후보를 고른다. 카탈로그 분석과 3D 웹 데모를 같이 둔다.
+NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간을 확정하면 **k-d 트리**가 반경 X 안의 후보를 고른다. 카탈로그 분석과 3D 웹 데모를 같이 두고, 거리 오차·근처 Gaia 광원·다중성계는 경로와 따로 점검한다.
 
 🌐 [Live Demo](https://exoplanet-hop-web.kim-kwanho.workers.dev) · 📂 [Repo](https://github.com/kim-kwanho/exoplanet-hop)
 
