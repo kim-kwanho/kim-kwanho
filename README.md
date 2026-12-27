@@ -24,10 +24,10 @@
 > **OOP 도메인 모델링**을 축으로, 도메인 설계부터 배포·실행까지 이어지는 프로젝트를 만듭니다.
 >
 > - **AI / RAG** — FastAPI · pgvector 검색 게이트 · 근거 없으면 답하지 않는 파이프라인
-> - **Web** — Next.js · TypeScript 실서비스 · Vite 데모 · Cloudflare Workers 배포
+> - **Web / Full-stack** — Next.js · TypeScript 실서비스 · Vite 데모 · Cloudflare Workers 배포
 > - **Algorithms** — Dijkstra · k-d 트리 · C++ OOP 협업 필터링
-> - **Data** — pandas · 멜론 인디 Top100 음향 특징 비교
-> - **Robotics** — ROS 2 · Nav2 · YOLO AMR, 로컬 LLM 상위 주행 판단
+> - **Data Analysis** — pandas · 멜론 인디 Top100 음향 특징 비교
+> - **Robotics / ROS 2** — ROS 2 · Nav2 · YOLO AMR, 로컬 LLM 상위 주행 판단
 
 <br/>
 
@@ -59,7 +59,7 @@
   <tr>
     <td colspan="2" valign="top">
 
-### 🐦 [AskBuddy](https://github.com/2026-Unithon/AskBuddy) — 2026 유니톤 해커톤
+#### 🐦 [AskBuddy](https://github.com/2026-Unithon/AskBuddy) — 2026 유니톤 해커톤
 
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
 <img src="https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16"/>
@@ -90,7 +90,7 @@
   <tr>
     <td width="50%" valign="top">
 
-### ⛪ [hub_web](https://github.com/tech-hubworship/hub_web)
+#### ⛪ [hub_web](https://github.com/tech-hubworship/hub_web)
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
@@ -103,7 +103,7 @@
 </td>
     <td width="50%" valign="top">
 
-### 🚌 [hubup-quest](https://github.com/kim-kwanho/hubup-quest)
+#### 🚌 [hubup-quest](https://github.com/kim-kwanho/hubup-quest)
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
@@ -118,7 +118,7 @@
   <tr>
     <td colspan="2" valign="top">
 
-### 📸 [event-photobooth](https://github.com/kim-kwanho/event-photobooth)
+#### 📸 [event-photobooth](https://github.com/kim-kwanho/event-photobooth)
 
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
@@ -140,7 +140,7 @@
   <tr>
     <td colspan="2" valign="top">
 
-### 🌌 [exoplanet-hop](https://github.com/kim-kwanho/exoplanet-hop)
+#### 🌌 [exoplanet-hop](https://github.com/kim-kwanho/exoplanet-hop)
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -168,7 +168,7 @@ NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간�
   <tr>
     <td colspan="2" valign="top">
 
-### 🎵 [indie-top100](https://github.com/kim-kwanho/indie-top100) — Data Analysis Tutorial
+#### 🎵 [indie-top100](https://github.com/kim-kwanho/indie-top100) — Data Analysis Tutorial
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
@@ -195,7 +195,7 @@ NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간�
   <tr>
     <td colspan="2" valign="top">
 
-### 🤖 [AMR_firstTeam1](https://github.com/kim-kwanho/AMR_firstTeam1) — Toy Guide (fork)
+#### 🤖 [AMR_firstTeam1](https://github.com/kim-kwanho/AMR_firstTeam1) — Toy Guide (fork)
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2 Humble"/>
