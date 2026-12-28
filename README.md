@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=header&text=KIM%20KWAN%20HO&fontSize=44&fontColor=fff&animation=twinkling" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=header&text=KIM%20KWAN%20HO&fontSize=44&fontColor=fff&animation=twinkling" width="100%" alt="KIM KWAN HO"/>
 
 <div align="center">
 
@@ -17,7 +17,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=6366f1&height=2&section=header" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=6366f1&height=2&section=header" width="100%" alt=""/>
 
 ## 👋 About
 
@@ -40,7 +40,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2"/>
+  <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2 Humble"/>
   <img src="https://img.shields.io/badge/Nav2-00A0DF?style=flat-square" alt="Nav2"/>
 </p>
 
@@ -74,6 +74,7 @@
 **근거가 없으면 답하지 않는다** — 검색 게이트가 `miss`면 LLM을 아예 호출하지 않고 점주에게 넘긴다. 점주의 30초 답변이 그대로 매장의 영구 지식이 되는 순환이 제품의 핵심.
 
 > 담당: **DB 스키마 24테이블 + pgvector** · 인증·초대코드 · **검색 게이트 `/reg/retrieve`** · 미답변 순환 백엔드
+>
 > 벡터 유사도만으로는 "주차 자리 어디예요?"와 "컵은 어디 있어요?"가 안 갈려서, 질문의 앵커 낱말이 카드 본문에 실제로 등장하는지 보는 그라운딩 검사를 얹어 오답을 걷어냈다.
 
 🌐 [Live](https://askbuddy.kr) · 📂 [Repo](https://github.com/2026-Unithon/AskBuddy)
@@ -154,7 +155,7 @@
 
 NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간을 확정하면 **k-d 트리**가 반경 X 안의 후보를 고른다. 카탈로그 분석과 3D 웹 데모를 같이 두고, 거리 오차·근처 Gaia 광원·다중성계는 경로와 따로 점검한다.
 
-🌐 [Live Demo](https://exoplanet-hop-web.kim-kwanho.workers.dev) · 📂 [Repo](https://github.com/kim-kwanho/exoplanet-hop)
+🌐 [Live](https://exoplanet-hop-web.kim-kwanho.workers.dev) · 📂 [Repo](https://github.com/kim-kwanho/exoplanet-hop)
 
 </td>
   </tr>
@@ -211,13 +212,13 @@ NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간�
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=6366f1&height=2&section=header" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=6366f1&height=2&section=header" width="100%" alt=""/>
 
 ## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="180" alt="GitHub Stats" src="https://readme-stats-fast.vercel.app/api?username=kim-kwanho&show_icons=true&theme=tokyonight&hide_border=true&icon_color=6366F1&title_color=6366F1&text_color=c9d1d9" />
+<img height="180" alt="kim-kwanho GitHub Stats" src="https://readme-stats-fast.vercel.app/api?username=kim-kwanho&show_icons=true&theme=tokyonight&hide_border=true&icon_color=6366F1&title_color=6366F1&text_color=c9d1d9" />
 
 </div>
 
