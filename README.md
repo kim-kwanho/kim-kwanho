@@ -2,18 +2,18 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=640&lines=%EC%88%AD%EC%8B%A4%EB%8C%80%ED%95%99%EA%B5%90+%C2%B7+%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98+%C2%B7+Next.js;TypeScript+%EC%9B%B9+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B0%9C%EB%B0%9C;RAG+%C2%B7+pgvector+%C2%B7+FastAPI;Dijkstra+%C2%B7+k-d+%ED%8A%B8%EB%A6%AC+%C2%B7+%EC%B5%9C%EB%8B%A8+%EA%B2%BD%EB%A1%9C;pandas+%C2%B7+Data+Analysis;ROS+2+%C2%B7+Nav2+%C2%B7+AMR+%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=640&lines=%EC%88%AD%EC%8B%A4%EB%8C%80%ED%95%99%EA%B5%90+%C2%B7+%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98+%C2%B7+Next.js;TypeScript+%EC%9B%B9+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B0%9C%EB%B0%9C;RAG+%C2%B7+pgvector+%C2%B7+FastAPI;Dijkstra+%C2%B7+k-d+%ED%8A%B8%EB%A6%AC+%C2%B7+%EC%B5%9C%EB%8B%A8+%EA%B2%BD%EB%A1%9C;pandas+%C2%B7+Data+Analysis;ROS+2+%C2%B7+Nav2+%C2%B7+AMR+%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89" alt="숭실대학교 · 알고리즘 · Next.js / TypeScript 웹 서비스 개발 / RAG · pgvector · FastAPI / Dijkstra · k-d 트리 · 최단 경로 / pandas · Data Analysis / ROS 2 · Nav2 · AMR 자율주행"/>
 
 <br/>
 
 <a href="https://github.com/kim-kwanho">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 프로필"/>
 </a>
 <a href="https://leetcode.com/u/kim-kwanho/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode 프로필"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=kim-kwanho&label=Profile%20views&color=6366f1&style=flat-square" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=kim-kwanho&label=Profile%20views&color=6366f1&style=flat-square" alt="kim-kwanho 프로필 조회수"/>
 
 </div>
 
@@ -34,7 +34,7 @@
 ## 🛠 Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,py,fastapi,postgres,supabase,cpp,docker,git&perline=5&theme=dark" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,py,fastapi,postgres,supabase,cpp,docker,git&perline=5&theme=dark" alt="TypeScript, React, Next.js, Python, FastAPI, PostgreSQL, Supabase, C++, Docker, Git"/>
 </div>
 
 <p align="center">
