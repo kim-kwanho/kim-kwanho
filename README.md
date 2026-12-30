@@ -220,10 +220,8 @@ NASA 호스트 좌표로 그래프를 만들고, **Dijkstra**가 누적 시간�
 
 <img height="180" alt="kim-kwanho GitHub Stats" src="https://readme-stats-fast.vercel.app/api?username=kim-kwanho&show_icons=true&theme=tokyonight&hide_border=true&icon_color=6366F1&title_color=6366F1&text_color=c9d1d9" />
 
-</div>
+<br/>
 
-<div align="center">
-
-<sub>✨ Thanks for visiting!</sub>
+<sub>✨ 방문해 주셔서 감사합니다!</sub>
 
 </div>
